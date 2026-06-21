@@ -8,6 +8,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-  base: '/Portfolio-Chandu/',
+  base: '/My-Portfolio-Chandu/',
 })
+
 
